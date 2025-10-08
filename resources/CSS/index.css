@@ -1,0 +1,259 @@
+/* ========== Global Styles ========== */
+:root {
+  --neutral-bg: #f9fafb;
+  --text-color: #111827;
+  --accent-color: #2563eb;
+  --popup-color: #dedede;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-color);
+  background-color: var(--neutral-bg);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background-color: white;
+  padding: 2rem 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+header h1 {
+  margin-bottom: 0.3rem;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+
+/* ========== Header ========== */
+header {
+  background-color: white;
+  border-bottom: 5px solid #e5e7eb;
+  padding: 1.5rem 2rem;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header-left {
+  text-align: left;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.header-left p {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.header-right ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-right a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.header-right a:hover {
+  color: #6484dd;
+}
+
+/* ========== Colors Section ========== */
+.color-theme {
+  margin-top: 2rem;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  border-radius: 10px;
+  background: white;
+}
+
+.color-theme h3 {
+  margin-top: 0;
+  color: var(--accent-color);
+}
+
+.color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.color-swatch {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.desc {
+  margin-top: 0.5rem;
+  color: #4b5563;
+  font-size: 0.9rem;
+  background-color: var(--popup-color);
+  padding: 5px 0px;
+}
+
+/* ========== Typography Section ========== */
+.font-sample {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.font-sample h3 {
+  margin-bottom: 0.5rem;
+  color: var(--accent-color);
+}
+
+.font-sample .example {
+  margin: 0.5rem 0;
+  font-style: italic;
+  color: #374151;
+}
+
+/* ========== Text Elements Section ========== */
+#text-elements {
+  margin-bottom: 3rem;
+}
+
+.text-style {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.text-style h3 {
+  margin-top: 0;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.text-preview {
+  padding: 1rem;
+  border: 1px dashed #d1d5db;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  background-color: #f9fafb;
+}
+
+/* Preview Styles for Each Type */
+.main-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.subheading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.body-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.warning-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+/* ========== Footer ========== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: white;
+  border-top: 2px solid #e5e7eb;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer ul li {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0.2rem;
+}
+
+footer ul li + li::before {
+  content: " | ";
+  color: #9ca3af; /* light gray */
+  margin: 0 0.5rem;
+}
+
+footer a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
